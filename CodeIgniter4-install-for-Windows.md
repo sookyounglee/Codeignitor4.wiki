@@ -3,7 +3,7 @@
 https://bcit-ci.github.io/CodeIgniter4/installation/downloads.html
 ```
 
-### Move CodeIgniter Apache htdocs
+### Move CodeIgniter Apache > htdocs
 ```
 C:\Apache24\htdocs\your CodeIgniter download sources
 ```
