@@ -12,6 +12,7 @@ C:\Apache24\htdocs\your CodeIgniter download sources
 ```
 C:\Apache24\htdocs\application(CodeIgniter_folder)\App.php
 
-== Edit App.php [line 24] ==
+* Edit App.php [line 24]
 public $baseURL = 'http://localhost:80/public/';
 ```
+
